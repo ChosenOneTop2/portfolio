@@ -943,6 +943,10 @@ section[id] {
   grid-column: span 5;
 }
 
+.work-grid > .project:last-child:nth-child(odd) {
+  grid-column: span 12;
+}
+
 .project-image {
   display: block;
   overflow: hidden;
@@ -1777,7 +1781,10 @@ section[id] {
     grid-template-columns: 1fr;
   }
 
-  .work-grid > .project {
+  .work-grid > .project,
+  .work-grid > .project:nth-child(odd),
+  .work-grid > .project:nth-child(even),
+  .work-grid > .project:last-child:nth-child(odd) {
     grid-column: 1 / -1;
   }
 
